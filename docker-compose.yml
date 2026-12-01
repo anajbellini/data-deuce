@@ -1,3 +1,6 @@
+# Pinned so volume names don't depend on the checkout folder name
+name: datadeuce
+
 x-airflow-common: &airflow-common
   build:
     context: .

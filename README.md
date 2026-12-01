@@ -2,7 +2,7 @@
 
 > 🚧 Work in progress.
 
-Full documentation lives in the [Wiki](https://gitlab.com/anajuliabellini/data-engineering-portfolio/DataDeuce/-/wikis/Home).
+Full documentation lives in the [Wiki](https://gitlab.com/ajb-portfolio/data-deuce/-/wikis/Home).
 
 ## How this project was built
 
